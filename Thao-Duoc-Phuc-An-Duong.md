@@ -1,0 +1,3 @@
+Điều kiện tiên quyết để hỗ trợ trong suốt quá trình điều trị bệnh tiểu đường là chế độ dinh dưỡng phù hợp. Bệnh nhân mắc bệnh tiểu đường tuýp 1 nên ăn nhiều trái cây có múi hay táo. Để bổ sung chất xơ cho cơ thể, hạn chế ăn nhiều thực phẩm chứa nhiều chất béo bão hòa. Nên bổ sung các loại thịt trắng, hạn chế ăn các loại thịt đỏ như thịt bò, heo.
+
+Xem thêm: https://thaoduoctpco.com/san-pham/thao-duoc-phuc-an-duong-1-lieu-trinh.html
