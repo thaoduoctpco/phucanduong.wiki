@@ -1,3 +1,0 @@
-- Thảo Dược Phúc An đường được tinh chế từ các thảo dược vô cùng quý hiếm. Dưới đây là một số thành phần thảo dược hỗ trợ bệnh tiểu đường quý hiếm được đã được kiểm nghiệm về chất lượng cũng như khả năng hỗ trợ điều trị bệnh của chúng bao gồm: Cao dây thìa canh (6g), Cao giảo cổ làm (6g), Cao khổ qua (6g), Cao cỏ ngọt (4g), Cao tri mẫu (4g), Bột ngũ vị tử (4g), Bột sinh địa (3g), Bột thiên môn (3g), Bột huyền sâm (3g), Bột hồng hoa (2g), Bột trạch tả (2g), Bột hoài sơn (2g).
-
-Xem chi tiết: https://thaoduoctpco.com/san-pham/thao-duoc-phuc-an-duong.html
