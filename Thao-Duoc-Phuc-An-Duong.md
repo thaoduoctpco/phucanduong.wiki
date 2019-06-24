@@ -22,9 +22,9 @@ Bạn đang mắc bệnh tiểu đường tuýp 1, bạn đang hoang mang lo s�
 
 Xem thêm: https://thaoduoctpco.blogspot.com/2019/06/thao-duoc-phuc-duong.html
 
-Tiểu đường tuýp 1 là bệnh mãn tính rất khó chữa, người mắc bệnh tiểu đường tuýp 1 cần phải có sự quyết tâm cao và sự quan tâm của người thân để có thể đạt được hiệu quả tốt.
+Trong cuộc sống hàng ngày, nhiều người nghĩ rằng: Bệnh tiểu đường có thể lây lan qua đường máu vì căn bệnh này là do lượng đường trong máu tăng nhanh. Do đó, mọi người thường rất lo lắng và ngại thực hiện truyền máu nếu không may nhận được máu từ bệnh nhân tiểu đường. 
 
-Tham khảo thêm: https://www.vingle.net/posts/2625094
+Tham khảo thêm: https://enetget.com/post/378634
 
 Insulin được sử dụng rất nhiều trong quá trình điều trị bệnh tiểu đường tuýp 1, tùy thuộc vào nhu cầu của bệnh nhân mà bác sĩ có thể kê toa phù hợp. Có thể chọn tiêm hoặc truyền insulin vào cơ thể. Không thể dùng insulin bằng đường uống để giảm thấp lượng đường trong máu, vì enzyme dạ dày sẽ gây trở ngại hoạt động của insulin.
 
