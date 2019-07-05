@@ -28,7 +28,7 @@ Tham khảo thêm: https://enetget.com/post/378634
 
 Insulin được sử dụng rất nhiều trong quá trình điều trị bệnh tiểu đường tuýp 1, tùy thuộc vào nhu cầu của bệnh nhân mà bác sĩ có thể kê toa phù hợp. Có thể chọn tiêm hoặc truyền insulin vào cơ thể. Không thể dùng insulin bằng đường uống để giảm thấp lượng đường trong máu, vì enzyme dạ dày sẽ gây trở ngại hoạt động của insulin.
 
-Xem chi tiết tại đây: https://gab.com/thaoduoctpco/posts/eVp0Z1pQZUtaSUtGVW1ZS0ZHRVZudz09
+Xem chi tiết tại đây: https://gab.com/thaoduoctpco/posts/10831510159125385
 
 Theo nghiên cứu tại Mỹ cho thấy: 200.000 người Mỹ sử dụng gạo trắng hàng ngày đều dẫn đến bệnh tiểu đường tuýp 2. Từ đó, cho thấy rằng ăn nhiều gạo trắng làm tăng nguy cơ mắc bệnh tiểu đường và lượng đường huyết trong máu tăng cao. Cho nên người bệnh tiểu đường cần hạn chế sử dụng gạo trắng để kiểm soát tốt lượng đương huyết của bản thân.
 
